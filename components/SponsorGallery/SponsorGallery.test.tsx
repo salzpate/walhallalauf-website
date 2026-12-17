@@ -20,12 +20,6 @@ describe('SponsorGallery', () => {
     expect(screen.getByAltText('Sponsor 2')).toBeInTheDocument();
   });
 
-  it('rendert Gruppen-Headline', () => {
-    render(<SponsorGallery groups={mockGroups} />);
-
-    expect(screen.getByText('Hauptsponsoren')).toBeInTheDocument();
-  });
-
   it('rendert Sponsor-Bilder mit korrekten URLs', () => {
     render(<SponsorGallery groups={mockGroups} />);
 

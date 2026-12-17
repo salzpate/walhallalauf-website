@@ -27,7 +27,6 @@ function SponsorGallery(props: PropsWithChildren<SponsorGalleryProps>): JSX.Elem
       {groups.map(group => {
         return (
           <div key={group.id}>
-            <h3 className="lg:text-1xl mt-6 text-lg font-medium tracking-tight uppercase sm:text-xl">{group.name}</h3>
             <ul key={group.id} className="my-6 block gap-x-4 sm:my-8 sm:columns-2 md:columns-4 lg:columns-5">
               {group.items.map(item => {
                 return (
