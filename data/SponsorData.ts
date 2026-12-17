@@ -2,8 +2,8 @@ import { SponsorGalleryGroup } from '@/components/SponsorGallery/SponsorGallery'
 
 export const SponsorData: SponsorGalleryGroup[] = [
   {
-    id: 'sponsor-gold',
-    name: 'Gold Partner',
+    id: 'partner',
+    name: 'Unterstützer und Partner',
     items: [
       {
         id: 'sponsor-raiba',
@@ -11,12 +11,6 @@ export const SponsorData: SponsorGalleryGroup[] = [
         link: 'https://www.rb-os.de',
         name: 'Raiffeisenbank Oberpfalz Süd eG',
       },
-    ],
-  },
-  {
-    id: 'sponsor-silver',
-    name: 'Silber Partner',
-    items: [
       {
         id: 'sponsor-killmann',
         imageUrl: '/assets/images/sponsoring/killmann-2023.png',
@@ -53,12 +47,6 @@ export const SponsorData: SponsorGalleryGroup[] = [
         link: 'https://forst.thurnundtaxis.de',
         name: 'Thurn und Taxis Forst GmbH & Co. KG',
       },
-    ],
-  },
-  {
-    id: 'sponsor-bronze',
-    name: 'Bronze Partner',
-    items: [
       {
         id: 'sponsor-apotheke',
         imageUrl: '/assets/images/sponsoring/thurnundtaxis-apotheke-2022.jpg',

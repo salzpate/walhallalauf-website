@@ -188,8 +188,8 @@ function Informationen(): JSX.Element {
           </ul>
         </article>
       </PageSection>
-      <PageSection headline="Sponsoren" id="sponsoren" subSection className="page-section pb-6 sm:pb-8">
-        <p>Wir sagen vielen Dank für die Unterstützung an unsere Partner und Sponsoren</p>
+      <PageSection headline="Unterstützer" id="unterstuetzer" subSection className="page-section pb-6 sm:pb-8">
+        <p>Wir sagen vielen Dank für die Unterstützung an unsere Partner und Unterstützer</p>
         <SponsorGallery groups={SponsorData} />
       </PageSection>
     </>

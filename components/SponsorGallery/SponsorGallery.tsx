@@ -32,9 +32,7 @@ function SponsorGallery(props: PropsWithChildren<SponsorGalleryProps>): JSX.Elem
               {group.items.map(item => {
                 return (
                   <li key={item.id} className="mb-4">
-                    <a href={item.link} target="_blank" rel="noreferrer" className="hover:opacity-60">
-                      <img src={item.imageUrl} alt={item.name} className="images-dark pb-4" />
-                    </a>
+                    <img src={item.imageUrl} alt={item.name} className="images-dark pb-4" />
                   </li>
                 );
               })}

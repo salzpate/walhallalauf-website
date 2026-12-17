@@ -26,22 +26,23 @@ describe('SponsorGallery', () => {
     expect(screen.getByText('Hauptsponsoren')).toBeInTheDocument();
   });
 
-  it('rendert Sponsor-Links mit korrekten URLs', () => {
+  it('rendert Sponsor-Bilder mit korrekten URLs', () => {
     render(<SponsorGallery groups={mockGroups} />);
 
-    const links = screen.getAllByRole('link');
-    expect(links[0]).toHaveAttribute('href', 'https://sponsor1.com');
-    expect(links[1]).toHaveAttribute('href', 'https://sponsor2.com');
+    expect(screen.getByAltText('Sponsor 1')).toHaveAttribute('src', '/sponsor1.jpg');
+    expect(screen.getByAltText('Sponsor 2')).toHaveAttribute('src', '/sponsor2.jpg');
   });
 
-  it('öffnet Links in neuem Tab', () => {
+  it('rendert keine Links um Sponsor-Bilder', () => {
     render(<SponsorGallery groups={mockGroups} />);
 
-    const links = screen.getAllByRole('link');
-    links.forEach(link => {
-      expect(link).toHaveAttribute('target', '_blank');
-      expect(link).toHaveAttribute('rel', 'noreferrer');
-    });
+    expect(screen.queryAllByRole('link')).toHaveLength(0);
+  });
+
+  it('hat korrekte ID', () => {
+    const { container } = render(<SponsorGallery id="sponsoren" groups={mockGroups} />);
+
+    expect(container.querySelector('#sponsoren')).toBeInTheDocument();
   });
 
   it('rendert nichts wenn keine Gruppen vorhanden sind', () => {
