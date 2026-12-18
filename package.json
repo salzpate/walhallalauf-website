@@ -19,7 +19,7 @@
   },
   "dependencies": {
     "@heroicons/react": "^2.2.0",
-    "@salzpate/react-ui": "^1.5.10",
+    "@salzpate/react-ui": "^1.5.11",
     "@sanity/image-url": "^2.2.0",
     "axios": "^1.22.0",
     "clsx": "^2.1.1",
